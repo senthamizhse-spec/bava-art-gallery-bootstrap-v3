@@ -1,0 +1,127 @@
+/***********************************************************************
+ *                    BAVA ART GALLERY - STYLE.CSS                     *
+ *                       TABLE OF CONTENTS                             *
+ ***********************************************************************
+ *                                                                     *
+ * 01 --- NAVBAR                                                       *
+ *     a) Transition effects for navbar links                          *
+ *     b) Hover effects (underline & opacity)                          *
+ *     c) Responsive design - Font size adjustment                     *
+ *                                                                     *
+ * 02 --- HOME PAGE: HERO CAROUSEL                                     *
+ *     a) Background styling for #heroCarousel element                 *
+ *     b) Rotate-in animation keyframes                                *
+ *     c) Responsive design - Display heading font size               *
+ *                                                                     *
+ * 03 --- ABOUT PAGE                                                   *
+ *     a) Image styling with rotate-in animation                       *
+ *     b) H2 heading font-weight styling                               *
+ *                                                                     *
+ * 04 --- CONTACT PAGE                                                 *
+ *     a) H2 heading font-weight styling                               *
+ *     b) Form input font size increase                                *
+ *                                                                     *
+ ***********************************************************************/
+
+/***********************************************************************
+ * 01 --- NAVBAR                                                       *
+ ***********************************************************************/
+
+/* 01a) Transition-in/out for navbar links - opacity & text-decoration */
+.navbar .nav-link {
+  transition: opacity 0.3s ease, text-decoration 0.3s ease;
+}
+
+.navbar .nav-icon {
+  font-weight: bold;
+}
+
+/* 01b) Navbar Links Hover Effect - underline & opacity reduction */
+.navbar .nav-link:hover {
+  text-decoration: underline;
+  opacity: 0.8;
+}
+
+/* 01c) Responsive design - navbar font size adjustment for mobile */
+@media (max-width: 768px) {
+  .navbar .nav-link {
+    font-size: 1.1rem;
+  }
+}
+
+
+
+/***********************************************************************
+ * 02 --- HOME PAGE: HERO CAROUSEL                                     *
+ ***********************************************************************/
+
+/* 02a) Background styling for #heroCarousel element - semi-transparent overlay */
+#heroCarousel {
+  background-color: rgba(0, 0, 0, 0.1);
+}
+
+/* 02b) Rotate-in animation keyframes - fade & rotate from scaled down */
+@keyframes rotateIn {
+  from {
+    opacity: 0;
+    transform: rotate(-15deg) scale(0.8);
+  }
+  to {
+    opacity: 1;
+    transform: rotate(0deg) scale(1);
+  }
+}
+
+/* 02c) Responsive design - display heading font size for mobile devices */
+@media (max-width: 576px) {
+  .display-5 {
+    font-size: 1.75rem;
+  }
+}
+
+
+
+
+/***********************************************************************
+ * 03 --- ABOUT PAGE                                                   *
+ ***********************************************************************/
+
+/* 03a) Image styling with rotate-in animation - portrait photo */
+/* .zoom-wrapper img {
+  animation: rotateIn 1s ease forwards;
+} */
+
+/* 03b) H2 heading font-weight styling - page title bold */
+.about h2 {
+  font-weight: bold;
+}
+
+.zoom-wrapper {
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+.zoom-wrapper img {
+  transition: transform 2s ease;
+}
+
+/* .zoom-wrapper:hover img {
+  transform: scale(1.15);
+} */
+
+/***********************************************************************
+ * 04 --- CONTACT PAGE                                                 *
+ ***********************************************************************/
+
+/* 04a) H2 heading font-weight styling - page title bold */
+.contact h2 {
+  font-weight: bold;
+}
+
+/* 04b) Form input font size increase - improved readability */
+.inputform {
+  font-size: 1.25rem;
+}
+
+
+  
